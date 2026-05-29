@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cisco Assignment</title>
+  </head>
+  <body>
+    
+    <div id="print" style="justify-items: center; margin-top: 40px; font-size: 30px;">
+        
+    </div>
+
+    <script>
+      const print = document.getElementById("print");
+
+      const person = {
+        name: "AKACHUKWU CHIEMELIE",
+        class: "SS2E",
+        age: 15,
+        state: "Anambra State",
+        hobbies: "Music",
+      };
+
+      print.innerHTML = 
+      `
+    <h1>Cisco Assignment</h1>
+    <p>${person.name}</p>
+    <p>${person.class}</p>
+    <p>${person.age}</p>
+    <p>${person.state}</p>
+    <p>${person.hobbies}</p>
+    `;
+
+      // console.log(person.name);
+    </script>
+  </body>
+</html>
